@@ -1,5 +1,5 @@
 // Put your OpenWeatherMap API key here
-const apiKey = 'YOUR_OPENWEATHERMAP_API_KEY';
+const apiKey = '87bed4a9c84a9a4733c7a940cb218e0f';
 
 // Get references to HTML elements
 const form = document.getElementById('search-form');
