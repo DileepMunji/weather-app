@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app-container {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+form {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+input[type='text'] {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 2px solid #74ebd5;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type='text']:focus {
+  border-color: #9face6;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #74ebd5;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #5ec4c1;
+}
+
+.weather-info {
+  background-color: #e6f0f8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.weather-info.hidden {
+  display: none;
+}
+
+#city-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.temp {
+  font-size: 48px;
+  font-weight: 800;
+  color: #0077b6;
+  margin-bottom: 8px;
+}
+
+.condition {
+  font-size: 20px;
+  font-weight: 600;
+  color: #023e8a;
+  margin-bottom: 12px;
+}
+
+#weather-icon {
+  width: 80px;
+  height: 80px;
+}
+
+.error-message {
+  margin-top: 15px;
+  color: #d90429;
+  font-weight: 600;
+}
